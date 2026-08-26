@@ -1,9 +1,12 @@
 import { Component } from '@angular/core';
+import { Navbar } from '../navbar/navbar';
 
 @Component({
-  imports: [],
-  selector: 'app-home',
-  styleUrl: './home.css',
-  templateUrl: './home.html',
+    selector: 'app-home',
+    imports: [Navbar],
+    templateUrl: './home.html',
+    styleUrl: './home.css'
 })
-export class Home {}
+export class Home {
+
+}
